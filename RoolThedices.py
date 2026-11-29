@@ -1,6 +1,6 @@
 def dice_roll(n, outcome):
     succes = 0
-    for i in range(6**n):
+    for i in range(6**n): # 6 -> Number of faces in the dice
         i0, lstDices = i,[]
         for _ in range(1,n+1):
             lstDices.append(i0%6+1)
